@@ -18,15 +18,14 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 **Projects**
 
-| Project | What it is | Live |
-|---------|------------|------|
-| Reel Edition | My portfolio as a production reel: animated gradient, project lists with images, staircase built on scroll | [View](https://tygovansteenpaal.github.io/studio-sites/kader/) |
-| Night Sky Edition | My portfolio as a trip through space: warp-speed starfield with every project as a planet | [View](https://tygovansteenpaal.github.io/studio-sites/noorderlicht/) |
-| Editorial Edition | My portfolio as an editorial: oversized serif type and words that light up as you scroll | [View](https://tygovansteenpaal.github.io/studio-sites/northpaw/) |
-| Experience Edition | My portfolio as a brand experience: floating 3D cards and stacked work cards | [View](https://tygovansteenpaal.github.io/studio-sites/unscripted/) |
-| ORVEL GT-1 | Fictional electric car brand site that combines all four styles, with a live configurator | [View](https://tygovansteenpaal.github.io/studio-sites/orvel/) |
-
-Source: [studio-sites](https://github.com/tygovansteenpaal/studio-sites)
+| Project | What it is | Stack | Live | Code |
+| --- | --- | --- | --- | --- |
+| ORVEL GT-1 | Fictional electric car brand with a live configurator | React, TypeScript | [View](https://tygovansteenpaal.github.io/orvel-gt1/) | [Repo](https://github.com/tygovansteenpaal/orvel-gt1) |
+| Golfslag | Fictional beach festival with a line-up reel and a page per act | Laravel, Blade | [View](https://tygovansteenpaal.github.io/golfslag-festival/) | [Repo](https://github.com/tygovansteenpaal/golfslag-festival) |
+| Noorderlicht | Fictional planetarium: warp through a starfield past all eight planets in 3D | Three.js, TypeScript | [View](https://tygovansteenpaal.github.io/noorderlicht-planetarium/) | [Repo](https://github.com/tygovansteenpaal/noorderlicht-planetarium) |
+| Northpaw | Fictional boxing club with editorial type and a filterable timetable | Vue, TypeScript | [View](https://tygovansteenpaal.github.io/northpaw-boxing/) | [Repo](https://github.com/tygovansteenpaal/northpaw-boxing) |
+| Unscripted | Fictional indie game studio with floating 3D cards and stacked games | Svelte, TypeScript | [View](https://tygovansteenpaal.github.io/unscripted-games/) | [Repo](https://github.com/tygovansteenpaal/unscripted-games) |
+| Studio Sites | Overview of all five concept sites, filterable by technology | HTML, CSS, JavaScript | [View](https://tygovansteenpaal.github.io/studio-sites/) | [Repo](https://github.com/tygovansteenpaal/studio-sites) |
 
 ---
 

@@ -16,6 +16,19 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 ---
 
+**Projects**
+
+| Project | What it is | Live |
+|---------|------------|------|
+| KADER° Production | Film production studio site with animated gradient background, project reel and scroll-built staircase | [View](https://tygovansteenpaal.github.io/studio-sites/kader/) |
+| Noorderlicht | Interactive night sky where 100 stars form a lighthouse constellation as you scroll | [View](https://tygovansteenpaal.github.io/studio-sites/noorderlicht/) |
+| Northpaw | Strategy studio site with oversized serif type, word-by-word scroll reveal and hover previews | [View](https://tygovansteenpaal.github.io/studio-sites/northpaw/) |
+| Unscripted | Brand experience agency site with floating 3D cards, stacked canvas work cards and marquees | [View](https://tygovansteenpaal.github.io/studio-sites/unscripted/) |
+
+Source: [studio-sites](https://github.com/tygovansteenpaal/studio-sites)
+
+---
+
 → **[tygovansteenpaal.github.io/portfolio](https://tygovansteenpaal.github.io/portfolio/)**
 
 ---

@@ -20,11 +20,11 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 | Project | What it is | Stack | Live | Code |
 | --- | --- | --- | --- | --- |
-| ORVEL GT-1 | Fictional electric car brand with a live configurator | React, TypeScript | [View](https://tygovansteenpaal.github.io/orvel-gt1/) | [Repo](https://github.com/tygovansteenpaal/orvel-gt1) |
-| Golfslag | Fictional beach festival with a line-up reel and a page per act | Laravel, Blade | [View](https://tygovansteenpaal.github.io/golfslag-festival/) | [Repo](https://github.com/tygovansteenpaal/golfslag-festival) |
-| Noorderlicht | Fictional planetarium: warp through a starfield past all eight planets in 3D | Three.js, TypeScript | [View](https://tygovansteenpaal.github.io/noorderlicht-planetarium/) | [Repo](https://github.com/tygovansteenpaal/noorderlicht-planetarium) |
-| Northpaw | Fictional boxing club with editorial type and a filterable timetable | Vue, TypeScript | [View](https://tygovansteenpaal.github.io/northpaw-boxing/) | [Repo](https://github.com/tygovansteenpaal/northpaw-boxing) |
-| Unscripted | Fictional indie game studio with floating 3D cards and stacked games | Svelte, TypeScript | [View](https://tygovansteenpaal.github.io/unscripted-games/) | [Repo](https://github.com/tygovansteenpaal/unscripted-games) |
+| VELKARO GT-1 | Fictional electric car brand with a live configurator | React, TypeScript | [View](https://tygovansteenpaal.github.io/velkaro-gt1/) | [Repo](https://github.com/tygovansteenpaal/velkaro-gt1) |
+| Zilttij | Fictional beach festival with a line-up reel and a page per act | Laravel, Blade | [View](https://tygovansteenpaal.github.io/zilttij-festival/) | [Repo](https://github.com/tygovansteenpaal/zilttij-festival) |
+| Sterrewad | Fictional planetarium: warp through a starfield past all eight planets in 3D | Three.js, TypeScript | [View](https://tygovansteenpaal.github.io/sterrewad-planetarium/) | [Repo](https://github.com/tygovansteenpaal/sterrewad-planetarium) |
+| Klinkvuist | Fictional boxing club with editorial type and a filterable timetable | Vue, TypeScript | [View](https://tygovansteenpaal.github.io/klinkvuist-boxing/) | [Repo](https://github.com/tygovansteenpaal/klinkvuist-boxing) |
+| Wobblequill | Fictional indie game studio with floating 3D cards and stacked games | Svelte, TypeScript | [View](https://tygovansteenpaal.github.io/wobblequill-games/) | [Repo](https://github.com/tygovansteenpaal/wobblequill-games) |
 | Studio Sites | Overview of all five concept sites, filterable by technology | HTML, CSS, JavaScript | [View](https://tygovansteenpaal.github.io/studio-sites/) | [Repo](https://github.com/tygovansteenpaal/studio-sites) |
 
 ---

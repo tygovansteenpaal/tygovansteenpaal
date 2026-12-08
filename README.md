@@ -20,11 +20,11 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 | Project | What it is | Live |
 |---------|------------|------|
-| KADER° Production | Film production studio site with animated gradient background, project reel and scroll-built staircase | [View](https://tygovansteenpaal.github.io/studio-sites/kader/) |
-| Noorderlicht | Interactive night sky where 100 stars form a lighthouse constellation as you scroll | [View](https://tygovansteenpaal.github.io/studio-sites/noorderlicht/) |
-| Northpaw | Strategy studio site with oversized serif type, word-by-word scroll reveal and hover previews | [View](https://tygovansteenpaal.github.io/studio-sites/northpaw/) |
-| Unscripted | Brand experience agency site with floating 3D cards, stacked canvas work cards and marquees | [View](https://tygovansteenpaal.github.io/studio-sites/unscripted/) |
-| ORVEL GT-1 | Fictional electric car brand site that combines all four styles, with AI-generated imagery and a live configurator | [View](https://tygovansteenpaal.github.io/studio-sites/orvel/) |
+| Reel Edition | My portfolio as a production reel: animated gradient, project lists with images, staircase built on scroll | [View](https://tygovansteenpaal.github.io/studio-sites/kader/) |
+| Night Sky Edition | My portfolio as a trip through space: warp-speed starfield with every project as a planet | [View](https://tygovansteenpaal.github.io/studio-sites/noorderlicht/) |
+| Editorial Edition | My portfolio as an editorial: oversized serif type and words that light up as you scroll | [View](https://tygovansteenpaal.github.io/studio-sites/northpaw/) |
+| Experience Edition | My portfolio as a brand experience: floating 3D cards and stacked work cards | [View](https://tygovansteenpaal.github.io/studio-sites/unscripted/) |
+| ORVEL GT-1 | Fictional electric car brand site that combines all four styles, with a live configurator | [View](https://tygovansteenpaal.github.io/studio-sites/orvel/) |
 
 Source: [studio-sites](https://github.com/tygovansteenpaal/studio-sites)
 

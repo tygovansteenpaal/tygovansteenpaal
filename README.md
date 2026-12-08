@@ -16,15 +16,7 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 ---
 
-**Projects**
-
-| Project | Description |
-|:--|:--|
-| [Zonefall](https://tygovansteenpaal.github.io/Site-s/zonefall/) | Browser battle royale for up to 10 players, peer to peer |
-| [Huddle](https://tygovansteenpaal.github.io/Site-s/huddle/) | Team chat with channels, threads, reactions and a call screen |
-| [Stash](https://tygovansteenpaal.github.io/Site-s/stash/) | Game marketplace with search, filters and a cart |
-| [PyVPN](https://github.com/tygovansteenpaal/secure_vpn) | VPN built on TUN interfaces with modern cryptography |
-| [Stravasa](https://github.com/tygovansteenpaal/stravasa) | PHP user authentication and profile platform |
+→ **[tygovansteenpaal.github.io/portfolio](https://tygovansteenpaal.github.io/portfolio/)**
 
 ---
 

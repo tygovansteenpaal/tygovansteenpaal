@@ -33,4 +33,4 @@ Full-stack developer from the Netherlands. I build games, web apps and tools.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/tygo-van-steenpaal-37715a3a9/) &nbsp;·&nbsp; Off the clock: gym and gaming
+[Email](mailto:tygovansteenpaalwerk@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tygo-van-steenpaal-37715a3a9/) &nbsp;·&nbsp; Off the clock: gym and gaming
